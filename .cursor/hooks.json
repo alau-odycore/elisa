@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "hooks": {
+    "beforeShellExecution": [
+      {
+        "command": "python3 .cursor/hooks/guard.py",
+        "timeout": 15,
+        "failClosed": true
+      }
+    ],
+    "beforeReadFile": [
+      {
+        "command": "python3 .cursor/hooks/guard.py",
+        "timeout": 10,
+        "failClosed": true
+      }
+    ],
+    "preToolUse": [
+      {
+        "command": "python3 .cursor/hooks/guard.py",
+        "timeout": 15,
+        "failClosed": true,
+        "matcher": "Shell|Read|Write|Delete|Edit"
+      }
+    ]
+  }
+}
